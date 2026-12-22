@@ -36,7 +36,7 @@
   <!-- ============ HEADER ============ -->
   <header class="site-header" id="siteHeader">
     <div class="wrap header-inner">
-      <a class="logo" href="#/" aria-label="Scents by Racheal, home">Scents by Racheal</a>
+      <a class="logo" href="#/" aria-label="Scents by Racheal, home">Scents <span class="logo-by">by</span> Racheal</a>
 
       <nav class="header-nav" aria-label="Primary">
         <a class="nav-link desktop-only" href="#shop" data-shop-link>Shop</a>
@@ -94,7 +94,9 @@
           <button class="chip" type="button" data-filter="bold">Bold</button>
         </div>
 
-        <div class="grid" id="productGrid" aria-live="polite"></div>
+        <p class="result-count" id="resultCount" aria-live="polite"></p>
+        <div class="grid" id="productGrid"></div>
+        <nav class="pagination" id="pagination" aria-label="Product pages" hidden></nav>
         <div class="empty-state" id="emptyState" hidden></div>
       </section>
 
@@ -103,7 +105,7 @@
         <div class="banner">
           <h2 class="banner-title">Not sure what you like?</h2>
           <p class="banner-text">Tell me who it's for and how you want to smell. I'll match you in under a minute.</p>
-          <button class="btn btn-light" type="button" data-open-quiz>Find my scent →</button>
+          <button class="btn btn-dark" type="button" data-open-quiz>Find my scent →</button>
         </div>
       </section>
 
@@ -140,7 +142,7 @@
   <!-- ============ FOOTER ============ -->
   <footer class="site-footer">
     <div class="wrap footer-inner">
-      <a class="logo footer-logo" href="#/">Scents by Racheal</a>
+      <a class="logo footer-logo" href="#/">Scents <span class="logo-by">by</span> Racheal</a>
       <div class="footer-links">
         <a id="footerWhatsapp" href="#" target="_blank" rel="noopener noreferrer">WhatsApp +233 54 280 2959</a>
         <a href="https://www.instagram.com/scentsbyracheal" target="_blank" rel="noopener noreferrer">Instagram @scentsbyracheal</a>
@@ -149,8 +151,8 @@
     </div>
   </footer>
 
-  <!-- Floating quiz button (phones only) -->
-  <button class="fab" type="button" data-open-quiz>Find my scent</button>
+  <!-- Toast (wishlist "coming soon", etc.) -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
 
   <!-- ============ QUIZ (dialog, built by JS) ============ -->
   <div class="quiz-overlay" id="quizOverlay" hidden>
