@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Scents by Racheal — Long-lasting perfumes, delivered in Accra</title>
+  <meta name="description" content="Hand-picked, sealed, long-lasting perfumes from Dubai, delivered anywhere in Accra. Find your scent in under a minute and order on WhatsApp." />
+  <meta name="theme-color" content="#111111" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Scents by Racheal" />
+  <meta property="og:title" content="Scents by Racheal — Long-lasting perfumes, delivered in Accra" />
+  <meta property="og:description" content="Hand-picked, sealed, long-lasting perfumes from Dubai, delivered anywhere in Accra. Find your scent in under a minute." />
+  <meta property="og:image" content="images/og-cover.jpg" />
+  <meta property="og:locale" content="en_GB" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Scents by Racheal" />
+  <meta name="twitter:description" content="Hand-picked, sealed, long-lasting perfumes, delivered in Accra." />
+  <meta name="twitter:image" content="images/og-cover.jpg" />
+
+  <!-- Favicon: a simple "S" in the logo serif -->
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+
+  <!-- Fonts: Inter for everything, Cormorant Garamond for the logo only -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header" id="siteHeader">
+    <div class="wrap header-inner">
+      <a class="logo" href="#/" aria-label="Scents by Racheal, home">Scents by Racheal</a>
+
+      <nav class="header-nav" aria-label="Primary">
+        <a class="nav-link desktop-only" href="#shop" data-shop-link>Shop</a>
+        <button class="btn btn-outline btn-sm desktop-only" type="button" data-open-quiz>Find my scent</button>
+        <a class="icon-btn" href="https://www.instagram.com/scentsbyracheal" target="_blank" rel="noopener noreferrer" aria-label="Scents by Racheal on Instagram (opens in a new tab)">
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false">
+            <rect x="3.2" y="3.2" width="17.6" height="17.6" rx="5" fill="none" stroke="currentColor" stroke-width="1.7"/>
+            <circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.7"/>
+            <circle cx="17" cy="7" r="1.15" fill="currentColor"/>
+          </svg>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============ HOME VIEW ============ -->
+    <div id="homeView">
+      <!-- Hero -->
+      <section class="hero wrap" aria-labelledby="heroHeading">
+        <span class="pill pill-grey">Fresh from Dubai · Delivered in Accra</span>
+        <h1 class="hero-heading" id="heroHeading">
+          Smell like
+          <span class="rotator" aria-live="polite">
+            <span class="rotator-word" id="rotatorWord">confidence.</span>
+          </span>
+        </h1>
+        <p class="hero-sub">Long-lasting perfumes people will stop you to ask about. Hand-picked, sealed, and brought to your door.</p>
+        <button class="btn btn-dark btn-lg" type="button" data-open-quiz>Find my scent</button>
+      </section>
+
+      <!-- Shop -->
+      <section class="shop wrap" id="shop" aria-labelledby="shopHeading">
+        <div class="section-head">
+          <h2 id="shopHeading">Pick your scent</h2>
+          <p class="section-sub">Tap any bottle to see who it's for and how it smells.</p>
+        </div>
+
+        <div class="search-wrap">
+          <svg class="search-icon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false">
+            <circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="1.8"/>
+            <line x1="16.5" y1="16.5" x2="21" y2="21" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+          </svg>
+          <input id="searchInput" class="search-input" type="search" inputmode="search"
+                 placeholder="Search vanilla, oud, fresh..." aria-label="Search perfumes" autocomplete="off" />
+        </div>
+
+        <div class="chips" id="filterChips" role="group" aria-label="Filter perfumes">
+          <button class="chip is-active" type="button" data-filter="all">All</button>
+          <button class="chip" type="button" data-filter="him">For him</button>
+          <button class="chip" type="button" data-filter="her">For her</button>
+          <button class="chip" type="button" data-filter="unisex">Unisex</button>
+          <button class="chip" type="button" data-filter="fresh">Fresh</button>
+          <button class="chip" type="button" data-filter="sweet">Sweet</button>
+          <button class="chip" type="button" data-filter="bold">Bold</button>
+        </div>
+
+        <div class="grid" id="productGrid" aria-live="polite"></div>
+        <div class="empty-state" id="emptyState" hidden></div>
+      </section>
+
+      <!-- Banner -->
+      <section class="wrap">
+        <div class="banner">
+          <h2 class="banner-title">Not sure what you like?</h2>
+          <p class="banner-text">Tell me who it's for and how you want to smell. I'll match you in under a minute.</p>
+          <button class="btn btn-light" type="button" data-open-quiz>Find my scent →</button>
+        </div>
+      </section>
+
+      <!-- Perks -->
+      <section class="wrap perks" aria-label="Why shop with Scents by Racheal">
+        <div class="perk">
+          <span class="perk-num">1</span>
+          <div>
+            <h3 class="perk-title">Sealed originals</h3>
+            <p class="perk-text">Every bottle comes boxed and sealed.</p>
+          </div>
+        </div>
+        <div class="perk">
+          <span class="perk-num">2</span>
+          <div>
+            <h3 class="perk-title">Order in one tap</h3>
+            <p class="perk-text">Your WhatsApp message is ready.</p>
+          </div>
+        </div>
+        <div class="perk">
+          <span class="perk-num">3</span>
+          <div>
+            <h3 class="perk-title">Delivered in Accra</h3>
+            <p class="perk-text">Delivery anywhere in Accra.</p>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ============ PRODUCT VIEW (rendered by JS) ============ -->
+    <div id="productView" class="wrap" hidden></div>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <a class="logo footer-logo" href="#/">Scents by Racheal</a>
+      <div class="footer-links">
+        <a id="footerWhatsapp" href="#" target="_blank" rel="noopener noreferrer">WhatsApp +233 54 280 2959</a>
+        <a href="https://www.instagram.com/scentsbyracheal" target="_blank" rel="noopener noreferrer">Instagram @scentsbyracheal</a>
+      </div>
+      <p class="footer-fine">Hand-picked perfumes, sealed and delivered in Accra.</p>
+    </div>
+  </footer>
+
+  <!-- Floating quiz button (phones only) -->
+  <button class="fab" type="button" data-open-quiz>Find my scent</button>
+
+  <!-- ============ QUIZ (dialog, built by JS) ============ -->
+  <div class="quiz-overlay" id="quizOverlay" hidden>
+    <div class="quiz-backdrop" data-close-quiz></div>
+    <div class="quiz-sheet" id="quizSheet" role="dialog" aria-modal="true" aria-labelledby="quizTitle">
+      <div class="quiz-top">
+        <button class="quiz-back" id="quizBack" type="button" aria-label="Back to previous question" hidden>
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false">
+            <polyline points="15 5 8 12 15 19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+        <div class="quiz-dots" id="quizDots" aria-hidden="true"></div>
+        <button class="quiz-close" id="quizClose" type="button" aria-label="Close quiz" data-close-quiz>
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false">
+            <line x1="6" y1="6" x2="18" y2="18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            <line x1="18" y1="6" x2="6" y2="18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+      <h2 class="quiz-title" id="quizTitle">Find my scent</h2>
+      <div class="quiz-body" id="quizBody"></div>
+    </div>
+  </div>
+
+  <script src="products.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
