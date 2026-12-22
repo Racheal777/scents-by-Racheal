@@ -105,6 +105,7 @@ img { display: block; max-width: 100%; }
 }
 .pill-grey { background: var(--grey-100); color: var(--grey-600); }
 .pill-dark { background: var(--black); color: var(--white); }
+.pill-outline { background: transparent; color: var(--black); border: 1.5px solid var(--grey-300); }
 
 .icon-btn {
   display: inline-flex; align-items: center; justify-content: center;

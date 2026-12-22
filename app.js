@@ -59,15 +59,14 @@
   var activeFilter = "all";
 
   function cardHTML(p) {
+    // Deliberately minimal: photo, name, price. Everything else lives on the
+    // product page, which opens on tap.
     return '<button class="card reveal" type="button" data-id="' + p.id +
       '" aria-label="' + escapeHtml(p.name + ", " + p.genderLabel + ", GHS " + p.price) + '">' +
       '<span class="card-media">' +
       imgTag("images/" + p.id + "-bottle.jpg", p.name + " perfume bottle", p.name) +
-      '<span class="card-badge">' + escapeHtml(p.badge) + "</span>" +
       "</span>" +
-      '<span class="card-gender">' + escapeHtml(p.genderLabel) + "</span>" +
       '<span class="card-name">' + escapeHtml(p.name) + "</span>" +
-      '<span class="card-notes">' + escapeHtml(p.keyNotes) + "</span>" +
       '<span class="card-price">GHS ' + p.price + "</span>" +
       "</button>";
   }
@@ -215,7 +214,7 @@
       '<h1 class="pdp-name">' + escapeHtml(p.name) + "</h1>" +
       '<p class="pdp-tagline">' + escapeHtml(p.tagline) + "</p>" +
       '<div class="pdp-tags">' +
-      '<span class="pill pill-dark">' + escapeHtml(p.genderLabel) + "</span>" +
+      '<span class="pill pill-outline">' + escapeHtml(p.genderLabel) + "</span>" +
       '<span class="pill pill-grey">' + escapeHtml(p.mood) + "</span>" +
       '<span class="pill pill-grey">' + escapeHtml(p.bestFor) + "</span>" +
       "</div>" +
